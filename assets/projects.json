@@ -1,0 +1,20 @@
+{
+  "projects": [
+    {
+      "repo": "mohd-raiyan-portfolio",
+      "description": "Interactive Next.js engineering portfolio featuring scroll-driven canvas animations and project showcases."
+    },
+    {
+      "repo": "FSADENDSEMSKILLEXAM",
+      "description": "Full-stack Java application architecture built for end-semester systems engineering assessment."
+    },
+    {
+      "repo": "FSAD-skill9",
+      "description": "Modular Java backend and full-stack skill implementation."
+    },
+    {
+      "repo": "git-rai",
+      "description": "Web frontend and version-control workflow showcase."
+    }
+  ]
+}

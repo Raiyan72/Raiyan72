@@ -1,0 +1,33 @@
+{
+  "title": "Skill Radar",
+  "axes": [
+    {
+      "label": "Python",
+      "value": 88
+    },
+    {
+      "label": "SQL / PostgreSQL",
+      "value": 85
+    },
+    {
+      "label": "DSA",
+      "value": 80
+    },
+    {
+      "label": "Pandas / NumPy",
+      "value": 78
+    },
+    {
+      "label": "Scikit-learn",
+      "value": 72
+    },
+    {
+      "label": "Java / C++",
+      "value": 74
+    },
+    {
+      "label": "React / Next.js",
+      "value": 70
+    }
+  ]
+}
